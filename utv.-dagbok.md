@@ -1,3 +1,13 @@
+# 11/04/19
+## Gjort idag:
+Gjorde klart inlogg, lade till utlogg, började på threads. Man kan göra threads som kommer in i databasen men de syns inte på sidan
+
+## Nästa gång:
+Göra klart threads så att de syns på sidan
+
+## Problem:
+Databasen var låst när jag först skulle sätta in threads, men det gick att lösa genom att spara ändringar i dbBrowser
+
 # 04/04/19
 ## Gjort idag:
 Jag gjorde om databasen och lade till inlogg och registrering
