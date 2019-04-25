@@ -1,3 +1,13 @@
+# 25/04/19
+## Gjort idag:
+Fixade threads så att de syns på startsidan och började med kommentarer. Kommentarerna kommer upp på sidan men på alla threads.
+
+## Nästa gång:
+Fixa kommentarerna.
+
+## Problem:
+Det var svårt att få username på en thread för att jag inte kom ihåg sql så bra
+
 # 11/04/19
 ## Gjort idag:
 Gjorde klart inlogg, lade till utlogg, började på threads. Man kan göra threads som kommer in i databasen men de syns inte på sidan
