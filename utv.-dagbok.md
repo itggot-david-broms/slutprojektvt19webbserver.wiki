@@ -1,3 +1,13 @@
+# 05/02/19
+## Gjort idag:
+Man kan nu skriva replies
+
+## Nästa gång:
+sekvensdiagram
+
+## Problem:
+Att få id på den thread man skrev ett reply till
+
 # 25/04/19
 ## Gjort idag:
 Fixade threads så att de syns på startsidan och började med kommentarer. Kommentarerna kommer upp på sidan men på alla threads.
