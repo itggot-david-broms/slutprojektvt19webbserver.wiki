@@ -1,3 +1,13 @@
+# 16/05/19
+## Gjort idag:
+Halvdan dokumentation och validering och början på en delete_thread funktion
+
+## Nästa gång:
+Skriva klart delete_thread, lägga till edit_thread, edit_reply, och delete_reply
+
+## Problem:
+Göra så att bara personen som gjort ett inlägg kan ta bort det (olöst)
+
 # 05/02/19
 ## Gjort idag:
 Man kan nu skriva replies
